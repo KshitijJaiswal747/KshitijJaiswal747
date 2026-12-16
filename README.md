@@ -6,12 +6,13 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Python+Full-Stack+Developer;Backend+Engineer+%7C+REST+API+Builder;Applied+Machine+Learning+Enthusiast;Django+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker)](https://github.com/KshitijJaiswal747)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_ID)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KshitijJaiswal747)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaiswalkshitij143@gmail.com)
+<div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=KshitijJaiswal747&label=Profile+Views&color=8b5cf6&style=flat-square)
-![Followers](https://img.shields.io/github/followers/KshitijJaiswal747?label=Followers&style=flat-square&color=8b5cf6)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kshitij-jaiswal-9b958a284)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KshitijJaiswal747)
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaiswalkshitij143@gmail.com)
 
 </div>
 
